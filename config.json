@@ -1,0 +1,24 @@
+{
+    "data_source": "sdss",
+
+    "sdss": {
+        "object_id": "98",
+        "playback_rates": [10.0, 1.0],
+        "time_bin_days": 30.0
+    },
+
+    "dp1": {
+        "object_id": "OBJ01",
+        "playback_rates": [1.0, 0.01],
+        "time_bin_days": 0.5
+    },
+
+    "analysis": {
+        "note_duration": 0.45,
+        "selected_band": "g",
+        "window_points": 24,
+        "pitch_thresholds": [0.5, 1.0, 2.0, 3.0, 4.0],
+        "reference_threshold": 2.0,
+        "save_results": true
+    }
+}

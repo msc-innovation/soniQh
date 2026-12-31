@@ -1,0 +1,30 @@
+# Dependencies used and tested in the soniQh research workflow.
+# Installation instructions are also provided in the individual notebooks.
+
+# Scientific computing
+numpy==2.6.0
+pandas==3.1.2
+scipy==1.18.1
+
+# Astronomical time-series analysis
+feets==1.0.1
+astropy==8.0.3
+statsmodels==0.15.0
+light-curve==0.14.0
+
+# Parquet data support
+pyarrow==27.0.0
+
+# Visualization
+matplotlib==3.11.2
+
+# Browser automation
+playwright==1.66.1
+
+# Chromium browser installation:
+# python -m playwright install chromium
+
+
+# Jupyter notebook support
+ipykernel
+ipython
